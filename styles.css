@@ -1,0 +1,472 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+:root {
+    --bg: #141416;
+    --font-color: #cc481e;
+    --font-color-secondary: #ffffff;
+    --bg-secondary-color: #181818;
+    --radius: 16px;
+    --shadow: 0 10px 20px rgba(186, 60, 6, 0.2);
+    --font-family: 'Arial, sans-serif';
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    background-color: var(--bg);
+    color: var(--font-color-secondary);
+    font-family: var(--font-family);
+    line-height: 1.6;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+ul {
+    list-style: none;
+}
+
+a {
+    color: var(--font-color);
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.btn {
+    display: inline-block;
+    background-color: var(--font-color);
+    color: #fff;
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    filter: brightness(0.9);
+    transform: translateY(-2px);
+}
+
+.btn-secondary {
+    background: transparent;
+    border: 2px solid var(--font-color);
+    color: var(--font-color);
+}
+
+.btn-secondary:hover {
+    background-color: var(--font-color);
+    color: #fff;
+}
+
+.btn-light {
+    background-color: #fff;
+    color: var(--font-color);
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo img {
+    width: 60px;
+}
+
+header {
+    position: fixed;
+    inset: 0 0 auto 0;
+    z-index: 99;
+
+}
+
+.menu {
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 5%;
+    background-color: var(--bg-secondary-color);
+    box-shadow: var(--shadow);
+
+}
+
+/* ESTILOS DE DESKTOP: O menu é visível por padrão */
+.link ul {
+    display: flex;
+    font-weight: 900;
+    gap: 30px;
+}
+
+.link ul li a:hover {
+    color: var(--font-color-secondary);
+    transition: 0.3s;
+}
+
+
+.hero-wrapper {
+    background: linear-gradient(135deg, #5c5a59, #0b0c0e );
+    padding-top: 80px;
+
+}
+
+.hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 60px;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 60px 20px;
+
+    /* height: 100vh; */
+}
+
+.hero h1 {
+    font-size: 48px;
+    line-height: 1.1;
+    margin-bottom: 20px;
+
+}
+
+.hero p {
+    font-size: 20px;
+    margin-bottom: 30px;
+    color: var(--font-color-secondary);
+}
+
+.hero img {
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 40px;
+}
+
+.hero-stats {
+    display: flex;
+    gap: 40px;
+}
+
+.hero-stats li {
+    display: flex;
+    flex-direction: column;
+
+}
+
+.hero-stats strong {
+    font-size: 28px;
+    color: var(--font-color);
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+
+.cardapio {
+    padding: 80px 5%;
+    text-align: center;
+
+}
+
+.cardapio h2 {
+    font-size: 40px;
+    padding-top: 80px;
+    margin-bottom: 10px;
+    color: var(--font-color);
+}
+
+.cardapio p {
+    font-size: 18px;
+    margin-bottom: 50px;
+    color: var(--font-color-secondary);
+}
+
+.menu-grid li {
+    position: relative;
+    background-color: var(--bg-secondary-color);
+    border-radius: var(--radius);
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    text-align: left;
+}
+
+.menu-grid li img {
+    width: 100%;
+    object-fit: cover;
+}
+
+.menu-grid h3 {
+    padding: 20px 20px 10px;
+    font-size: 20px;
+}
+
+.menu-grid p {
+    padding: 0 20px;
+    font-size: 14px;
+    color: var(--font-color-secondary);
+}
+
+.menu-grid strong {
+    display: block;
+    padding: 15px 20px 0;
+    font-size: 22px;
+    color: var(--font-color);
+
+}
+
+.menu-grid .btn {
+    display: block;
+    margin: 25px 20px 20px;
+    text-align: center;
+    background-color: var(--font-color);
+    color: #fff;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+
+.sobre {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background: linear-gradient(135deg, #5c5a59, #0b0c0e );
+    align-items: center;
+    gap: 60px;
+    padding: 80px 5%;
+    font-size: 20px;
+    /* height: 100vh;  - Foi removido para melhor responsividade */
+}
+
+.sobre img {
+    width: 850px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
+
+
+.sobre h3 {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.sobre article {
+    margin-bottom: 30px;
+    line-height: 1.9;
+    text-align: justify;
+}
+
+.cta {
+    padding: 80px 5%;
+    text-align: center;
+
+}
+
+.cta h2 {
+    font-size: 40px;
+    margin-bottom: 10px;
+    color: var(--font-color);
+
+}
+
+.cta p {
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+
+footer {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 40px;
+    padding: 60px 5% 20px;
+    background: linear-gradient(135deg, #5c5a59, #0b0c0e );
+}
+
+footer .copy{
+    grid-column: 1/-1;
+    text-align: center;
+}
+
+
+/* ---------------------------------------------------------------------------------- */
+/* --- ESTILOS HAMBURGER (APLICADOS EM TODAS AS TELAS, MAS SÓ VISÍVEIS NO MOBILE) --- */
+/* ---------------------------------------------------------------------------------- */
+
+
+/* Esconde o botão 'Peça Agora' em telas pequenas */
+.desktop-btn {
+    display: inline-block; /* Visível por padrão em desktop */
+}
+
+/* Estilo do Botão Hamburger (Escondido por padrão no desktop) */
+.hamburger {
+    display: none; /* Escondido por padrão, será visível no mobile */
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 10px;
+    z-index: 100;
+}
+
+.hamburger .bar {
+    display: block;
+    width: 25px;
+    height: 3px;
+    margin: 5px auto;
+    background-color: var(--font-color);
+    transition: all 0.3s ease-in-out;
+}
+
+/* Animação X quando o menu estiver ABERTO (JS adiciona a classe 'active') */
+.hamburger.active .bar:nth-child(2) {
+    opacity: 0; /* Barra do meio some */
+}
+
+.hamburger.active .bar:nth-child(1) {
+    transform: translateY(8px) rotate(45deg); /* Gira a primeira barra */
+}
+
+.hamburger.active .bar:nth-child(3) {
+    transform: translateY(-8px) rotate(-45deg); /* Gira a terceira barra */
+}
+
+
+/* --- MEDIA QUERIES (BREAKPOINT DE RESPONSIVIDADE) --- */
+
+@media (max-width: 1024px) {
+    /* Ajustes Gerais para Tablets */
+    .hero h1 {
+        font-size: 40px;
+    }
+    
+    .hero-wrapper, .sobre {
+        padding: 60px 3%;
+    }
+}
+
+@media (max-width: 768px) {
+    /* Layout Mobile */
+    
+    /* CABEÇALHO - Mostra o Hamburger e esconde o botão desktop */
+    .hamburger {
+        display: block; /* Mostra o ícone em telas pequenas */
+    }
+    
+    .desktop-btn {
+        display: none; /* Oculta o botão 'Peça Agora' desktop */
+    }
+
+    .menu {
+        padding: 10px 5%; /* Ajusta o padding do menu */
+    }
+
+    /* MENU HAMBURGUER (Desliza de Cima para Baixo) */
+    .link {
+        /* Posição fixa de cima para baixo */
+        position: fixed;
+        top: -100%; /* CORRIGIDO: Inicia fora da tela (para cima) */
+        left: 0; /* Alinha o menu na largura total */
+        width: 100%;
+        height: auto; 
+        background-color: var(--bg-secondary-color);
+        transition: top 0.4s ease-in-out; /* CORRIGIDO: Transição TOP */
+        z-index: 98;
+        box-shadow: var(--shadow); 
+    }
+    
+    .link.active {
+        top: 85px; /* CORRIGIDO: Posição para descer o menu (altura do header) */
+    }
+
+    .link ul {
+        /* Garante que os links apareçam verticalmente */
+        flex-direction: column;
+        align-items: center;
+        padding: 30px 0;
+        gap: 20px;
+        width: 100%;
+    }
+    
+    /* Seções Principais */
+    .hero {
+        grid-template-columns: 1fr; /* Coloca os elementos em coluna */
+        text-align: center;
+        padding-top: 30px;
+    }
+
+    .hero img {
+        display: none; /* Esconde a imagem principal no mobile */
+    }
+
+    .hero-buttons {
+        justify-content: center;
+        margin-bottom: 30px;
+    }
+
+    .hero-stats {
+        justify-content: center;
+    }
+
+    .sobre {
+        grid-template-columns: 1fr;
+        height: auto; /* Garante que não haja altura fixa */
+        padding: 60px 5%;
+        text-align: center;
+    }
+    
+    .sobre img {
+        width: 100%;
+        margin-bottom: 30px;
+    }
+    
+    .sobre article {
+        text-align: left;
+    }
+
+    /* Rodapé */
+    footer {
+        grid-template-columns: 1fr; /* Coloca o rodapé em coluna */
+        text-align: center;
+    }
+}
+
+/* Ajustes finos para telas muito pequenas */
+@media (max-width: 480px) {
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero p, .cta p {
+        font-size: 16px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+    }
+    
+    .btn {
+        width: 100%;
+    }
+
+    .hero-stats {
+        flex-wrap: wrap;
+        justify-content: space-around;
+    }
+}
